@@ -108,9 +108,8 @@ backend.add(import('@backstage/plugin-events-backend'));
 
 backend.add(import('@backstage/plugin-permission-backend'));
 backend.add(import('@backstage-community/plugin-rbac-backend'));
-backend.add(
-  import('@backstage-community/plugin-scaffolder-backend-module-annotator'),
-);
+// scaffolder-backend-module-annotator is delivered as a dynamic plugin
+// (default.packages in the plugin catalog), not compiled into the backend.
 backend.add(pluginIDProviderService);
 backend.add(rbacDynamicPluginsProvider);
 
